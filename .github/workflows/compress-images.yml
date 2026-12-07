@@ -16,6 +16,6 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Compress Images
-        uses: calibreapp/image-actions@761ca74da1e23f79c4892b4311e153f2d93780eb # main
+        uses: calibreapp/image-actions@66830b91455640a2f36fd66cec124187d8edd297 # main
         with:
           githubToken: ${{ secrets.GITHUB_TOKEN }}
